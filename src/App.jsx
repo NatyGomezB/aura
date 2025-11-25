@@ -3,6 +3,8 @@ import Context from './components/Context';
 import Features from './components/Features';
 import HowItWorks from './components/HowItWorks';
 import Prototype from './components/Prototype';
+import Packaging from './components/Packaging';
+import ProjectLink from './components/ProjectLink';
 import Footer from './components/Footer';
 
 function App() {
@@ -13,6 +15,8 @@ function App() {
       <Features />
       <HowItWorks />
       <Prototype />
+      <Packaging />
+      <ProjectLink />
       <Footer />
     </main>
   );
